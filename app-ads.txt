@@ -1,0 +1,7 @@
+# Official app-ads.txt for KrydiganCade Mobile Games
+# Host this file at the root of your Developer Website (e.g. https://krydigancade.github.io/app-ads.txt)
+# Google AdMob (Verified Publisher ID from Archmage ca-app-pub-9967636719780071)
+google.com, pub-9967636719780071, DIRECT, f08c47fec0942fa0
+
+# Unity Ads (Paste your exact authorized seller lines from Unity Dashboard -> Monetization -> Setup -> app-ads.txt)
+# Example format: unity.com, <YOUR_UNITY_ORG_ID>, DIRECT, 96c0c7e13429d53e
